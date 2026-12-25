@@ -83,7 +83,11 @@
   <li><a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Three/blob/main//Ch3_Worksheet_Based_Exercises_Solutions.pdf">Worksheet-Based Excercise Solutions</a></li>
 </ul>
 
-#### ❓<a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Three/blob/main/Ch3_Revision_Quiz_MCQ.pdf">Ch3 Revision Quiz - MCQ </a>  
+#### ❓Ch3 Revision MCQs 
+<ul>
+  <li><a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Three/blob/main/Ch3_Revision_Quiz_MCQ.pdf">Ch3 Revision Quiz 1 - MCQ </a></li>
+  <li><a href="https://github.com/SwEg21-03-07-FoP/FoP-I-Exercises-Solution/blob/main/MCQs%20-%20Review%20Questions/MCQ%20-%20Flow%20controls.md">Ch3 Revision Quiz 1 - MCQ</a></li>
+</ul>
 
 ### More Practical Examples
 ##### Exercise 3.1
@@ -135,7 +139,7 @@
   <li><a href="#">Worksheet-Based Excercise Solutions</a></li>
 </ul>
 
-#### ❓<a href="#">Ch3 Revision Quiz - MCQ </a>  
+#### ❓<a href="https://github.com/SwEg21-03-07-FoP/FoP_I_Chapter_Four/blob/main/Ch4_Revision_Quiz_MCQ.pdf">Ch4 Revision Quiz - MCQ </a>  
 
  ##### Activity 4.1: Array and String Initialization
  <ul>
@@ -170,7 +174,3 @@
     <li><a href="https://github.com/SwEg21-03-07-FoP/FoP-I-Exercises-Solution/blob/main/Chapter-4%20Array%20and%20Strings/quiz2-solution.cpp">Quiz-2 Solution</a></li>
  </ul> 
 
-<b>Revision MCQs</b>
-<ul>
-  <li><a href="https://github.com/SwEg21-03-07-FoP/FoP-I-Exercises-Solution/blob/main/MCQs%20-%20Review%20Questions/MCQ%20-%20Flow%20controls.md">Ch 3 - Flow Controls Revision MCQs</a></li>
-</ul>
